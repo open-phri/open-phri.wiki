@@ -1,0 +1,1 @@
+The documentation will be published and keep updated on the associated [GitBook](https://benjaminnavarro.gitbooks.io/openphri/).
